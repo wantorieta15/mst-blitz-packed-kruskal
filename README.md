@@ -2,7 +2,7 @@
 ![Rank](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/wantorieta15/mst-blitz-packed-kruskal/rank.svg)
 ![Reward](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/wantorieta15/mst-blitz-packed-kruskal/reward.svg)
 
-Bounty: https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa
+Bounty: [Minimum Spanning Tree Blitz on make.fun](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
 
 # Minimum Spanning Tree Blitz
 
