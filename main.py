@@ -55,9 +55,12 @@ def solve() -> None:
     else:
         # Pack each edge into a single int: (w << 32) | (u << 16) | v.
         # Sorting these ints sorts by (w, u, v), i.e. by weight first.
+        # Self-loops can never join two components, so drop them here
+        # instead of paying to sort and scan them in the main loop.
         edges = [
             (nums[i + 2] << 32) | (nums[i] << 16) | nums[i + 1]
             for i in range(2, len(nums), 3)
+            if nums[i] != nums[i + 1]
         ]
         edges.sort()
 
